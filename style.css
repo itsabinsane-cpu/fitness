@@ -1,0 +1,240 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+#header{
+    background-image: url(banner.jpg);
+    height: 80vh;
+    background-size: cover;
+    background-position: center;
+}
+.navbar-nav li a{
+    
+    float: left;
+    color: #fff;
+}
+.navbar-brand img{
+    width: 150px;
+    margin-left: 30px;
+}
+.navbar-toggler{
+    border: none;
+    outline: none;
+}
+.navbar .navbar-toggler{
+    color: #fff;
+    font-size: 26px;
+}
+.welcome{
+
+    padding: 50px 100px;
+    margin-top: -140px;
+    background-color: #fff;
+    box-shadow: 0 0 20px 7px rgb(0, 0, 0.2);
+}
+.welcome h1{
+    color:#333
+}
+.welcome .home-btn{
+    margin-top: 10px;
+
+    padding: 10px 30px;
+    border-radius: 30px;
+    background-color: #07f13e;
+    color: #fff;
+}
+.welcome .btn:focus{
+    box-shadow: none;
+
+
+}
+
+#about{
+    padding-top: 100px;
+    padding-bottom: 100px;
+}
+#about .col-md-6{
+
+    padding: 20px 10px;
+}
+#about h3{
+    margin: 20px auto;
+}
+#services{
+    background-color: #efefef;
+    padding-top: 80px;
+    padding-bottom: 80px;
+}
+#features{
+ 
+    padding: 100px 0;
+    background:linear-gradient(rgba(0,0,0,0.8),rgba(0,0,0,0.8)) ,url(feature-background.jpg);
+    background-position: center;
+    background-size: cover;
+    background-attachment: fixed;
+    color: #fff;
+}
+#features .col-md-6{
+    padding: 20px;
+}
+.feature-box .feature-left{
+    height: 120px;
+    width: 20%;
+    float: left;
+}
+
+.feature-box .feature-left .fa-solid{
+
+    padding-top: 13px;
+    font-size: 50px;
+    float: left;
+}
+.feature-box .feature-right{
+
+    height: 120px;
+    width: 80%;
+    
+}
+.feature-box .feature-right h4{
+    padding-top: 10px;
+    padding-left: 15px;
+    text-align: left;
+}
+.feature-box .feature-right p{
+    padding-left: 15px;
+    text-align: left;
+}
+#testimonials{
+    padding-top: 100px;
+    padding-bottom: 100px;
+}
+#testimonials .col-md-4{
+
+    padding: 10px 30px;
+}
+#testimonials img{
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    margin-left: -30px;
+    margin-top: -40px;
+    border: 5px solid #fff;
+    margin-bottom: 30px;
+}
+.review{
+
+    border-radius: 10px;
+    font-size: 16px;
+    padding: 10px 10px 10px 30px;
+    box-shadow: 0px 0px 20px 7px rgba(0,0,0,0.2);
+
+}
+.review .fa-twitter{
+
+
+    color: #013f7e;
+}
+#testimonials span{
+
+    color: #013f7e;
+    font-weight: 600;
+    font-size: 18px;
+}
+#testimonials h1{
+    
+    margin-bottom: 20px;
+    color: #013f7e;
+}
+#testimonials p{
+
+    padding-bottom: 20px;
+}
+#testimonials .middle{
+
+    margin-bottom: -30px;
+    margin-top: -30px;
+
+}
+.subscribe{
+    padding-top: 50px;
+    padding-bottom: 50px;
+    padding-left: 20px;
+    padding-right: 20px;
+    background-color: #013f7e;
+    position: relative;
+    box-shadow: 0 0 50px 7px rgba(0, green, 0,0,0.2)
+}
+.subscribe h3, .subscribe p{
+    color: #fff;
+}
+.subscribe .input-group{
+    max-width: 500px;
+    border-radius: 30px;
+    background: #fff;
+    margin: 10px auto;
+    padding: 5px;
+}
+.subscribe .form-control{
+    border: none;
+    background: transparent;
+}
+.subscribe .form-control:focus{
+    box-shadow: none;
+    background: transparent;
+}
+.subscribe, .input-group-append{
+
+    background-image: linear-gradient( to right , #1c03b5, #5c8bef);
+    border-radius: 30px;
+
+}
+.subscribe .input-group-text{
+    background: transparent;
+    border: none;
+    color: #fff;
+}
+.subscribe .btn:focus{
+    box-shadow: none;
+}
+#footer{
+    margin-top: 50px;
+    padding: 100px;
+    background-color: #efefef;
+    color: #013f7e;
+}
+.footer-logo{
+    width: 150px;
+    margin-top: 25px;
+    margin-bottom: 15px;
+}
+
+#footer h1{
+    font-size: 15px;
+    text-align: left;
+    margin: 25px 0px;
+}
+.Features{
+
+    padding-top: 22px;
+}
+#footer p{
+    font-size: 12px;
+    text-align: left;
+}
+.Features .left{
+
+    margin-right: 16px;
+    font-size: 20px;
+}
+.Features .city{
+    margin-left: 35px;
+}
+.fa-copyright{
+    margin-right: 4px;
+    font-size: 15px;
+    color: red;
+}
+#footer hr{
+
+    margin-top: 10px;
+}
